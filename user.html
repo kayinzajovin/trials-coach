@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- creating a form with for element -->
+    <form>
+      <div>
+        <label for="fullname">full name</label>
+        <input
+          id="fullname"
+          person="fullname"
+          type="text"
+          placeholder="e.g mary jane"
+          required
+        />
+        <label username="Username"></label>
+        <input
+          id="username"
+          type="text"
+          minlength="3"
+          maxlength="25"
+          placeholder="3-20 characters"
+        />
+      </div>
+      <label for="password">Password</label>
+      <input id="password" type="password" />
+      <div>
+        <div>
+          <label for="edge">age</label>
+          <input id="edge" type="number" />
+        </div>
+        <div>
+          <label for="appointment">reservation</label>
+          <input id="appointment" type="date" />
+        </div>
+        <div>
+          <label>gender</label>
+          <label
+            ><input type="radio" name="gender" value="female" />Female</label
+          >
+          <label><input type="radio" name="gender" value="male" />Male</label>
+        </div>
+        <div>
+          <label>skills</label>
+          <label
+            ><input type="checkbox" name="skills" value="html" />html</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="skills"
+              value="python"
+            />javascript</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="skills"
+              value="javascript"
+            />python</label
+          >
+        </div>
+        <button type="sbmit">Submit</button>
+      </div>
+      <div>
+        <label for="state">select your country</label>
+        <select>
+          <option value="">choose</option>
+          <option value="uganda">Uganda</option>
+          <option value="kenya">Kenya</option>
+          <option value="rwanda">Rwanda</option>
+          <option value="tanzania">Tanzania</option>
+        </select>
+      </div>
+      <label for="document">upload file or picture</label>
+      <input id="document" type="file" />
+      <div>
+        <label for="message">please leave a comment</label>
+        <textarea id="message"></textarea>
+      </div>
+    </form>
+    <div>
+      <img src="/images/pet/mine.jpeg" width="300px">
+    </div>
+  </body>
+</html>
